@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Support and help for Margo, the Markdown reader, editor and review tool.">
+  <title>Margo Support</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="index.html">Margo<span>.md</span></a>
+      <nav aria-label="Main navigation">
+        <a aria-current="page" href="index.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="container">
+    <div class="intro">
+      <p class="eyebrow">Margo for iPhone, iPad and Mac</p>
+      <h1>How can we help?</h1>
+      <p>Read, edit and review Markdown documents. Get help with local files, sample reviews and optional GitHub access.</p>
+      <a class="contact-button" href="mailto:margo@alexnauda.com">Email support</a>
+      <p class="contact-address"><a href="mailto:margo@alexnauda.com">margo@alexnauda.com</a></p>
+    </div>
+    <section class="section" aria-labelledby="getting-started">
+      <h2 id="getting-started">Getting started</h2>
+      <div class="cards">
+        <article>
+          <h3>Open or create a document</h3>
+          <p>From Home, choose <strong>Open Local File</strong> to open a Markdown file or <strong>New Document</strong> to create one. Use the editor to make changes, then save in the location you choose. No account is required.</p>
+        </article>
+        <article>
+          <h3>Try review</h3>
+          <p>Choose <strong>Try Sample Repository</strong> on Home. Open a changed file and add an annotation to see the review workflow. Use <strong>Simulate Commit</strong> to try write-back. Sample changes stay on your device.</p>
+        </article>
+        <article>
+          <h3>Connect GitHub</h3>
+          <p>For live repositories, choose the GitHub feature from Home and follow the authorization steps on GitHub. Use a GitHub account that can access the repositories you need. Margo requests permission to read and update GitHub repository files.</p>
+        </article>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="troubleshooting">
+      <h2 id="troubleshooting">Troubleshooting</h2>
+      <dl>
+        <dt>A file will not open again.</dt>
+        <dd>Reopen it through the system file picker. It may have moved or require renewed access from its file provider.</dd>
+        <dt>A GitHub commit reports a conflict.</dt>
+        <dd>Someone may have changed the file since you opened it. Preserve your edits before loading the latest revision. Review the new content before you commit again.</dd>
+        <dt>I am moving from a previous Mac installation.</dt>
+        <dd>Finish pending edits and quit the previous Margo application. Use File &gt; Import Legacy Review Drafts to choose the previous application's ReviewDrafts directory under Library/Application Support. Keep the original folder until the import is verified. If Margo reports conflicting drafts, choose the version to open and retain the recovered version as needed.</dd>
+        <dt>I want to disconnect from GitHub.</dt>
+        <dd>Sign out in Margo. To revoke its authorization on GitHub, visit <a href="https://github.com/settings/applications">Authorized OAuth Apps</a> and revoke Margo's access. Committed content remains in the repository.</dd>
+      </dl>
+    </section>
+    <section class="section contact-panel" aria-labelledby="contact">
+      <h2 id="contact">Contact support</h2>
+      <p>Email <a href="mailto:margo@alexnauda.com">margo@alexnauda.com</a> with your platform, operating system version, Margo version if available, and steps to reproduce the issue. Use a synthetic example when a document or screenshot would help.</p>
+      <p>Please keep passwords, authorization tokens, repository secrets and confidential document content out of support messages.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container"><span>Margo.md</span><a href="privacy.html">Privacy Policy</a></div>
+  </footer>
+</body>
+</html>
